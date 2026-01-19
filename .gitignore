@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Agente Audio/Temp
+*.mp3
+*.wav
+audio_segments/
+
+# Datos Personales/Memoria
+memoria.json
+memoria_agente.json
+
+# Modelos (Se descargan localmente, no se suben)
+models/
